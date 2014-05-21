@@ -14,6 +14,6 @@
 
 * 修复修改uuid时匹配错误bug
 
-## Version 1.3.1
+## Version 1.3.2
 
 * 优化password输入设置
