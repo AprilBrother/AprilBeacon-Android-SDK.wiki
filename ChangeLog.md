@@ -17,3 +17,7 @@
 ## Version 1.3.2
 
 * 优化password输入设置
+
+## Version 1.3.2
+
+* 修复password无法修改bug  以及密码输入错误后依旧有修改成功回调bug
