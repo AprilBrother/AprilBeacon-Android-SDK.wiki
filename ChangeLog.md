@@ -21,3 +21,11 @@
 ## Version 1.3.3
 
 * 修复password无法修改bug  以及密码输入错误后依旧有修改成功回调bug
+
+## Version 1.3.4
+
+* 添加密码输入错误回调
+
+## Version 1.3.5
+
+* 添加修改beacon校验 需固件版本为2.0及以上的AprilBeacon
