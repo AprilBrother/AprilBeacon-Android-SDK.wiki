@@ -1,3 +1,7 @@
+## Version 1.3.6
+
+* 支持修改名称为ABLight及ABSensor的AprilBeacon
+
 ## Version 1.3.5
 
 * 添加修改beacon校验 需固件版本为2.0及以上的AprilBeacon
