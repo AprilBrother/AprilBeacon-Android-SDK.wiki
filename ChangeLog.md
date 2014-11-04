@@ -2,7 +2,7 @@
 
 * 支持新固件2.1
 
-## Version 1.3.6
+## Version 1.3.
 
 * 支持修改名称为ABLight及ABSensor的AprilBeacon
 
