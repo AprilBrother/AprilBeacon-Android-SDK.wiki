@@ -1,3 +1,19 @@
+## Version 1.4.1
+
+* 添加对ABSensor401 传感器的支持
+
+## Version 1.4.0
+
+* 修复读取属性错误问题
+
+## Version 1.3.9
+
+* 添加proximity
+
+## Version 1.3.8
+
+* 修复部分bug
+
 ## Version 1.3.7
 
 * 支持新固件2.1
