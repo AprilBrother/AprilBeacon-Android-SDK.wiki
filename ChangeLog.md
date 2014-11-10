@@ -1,5 +1,9 @@
 ## Version 1.4.1
 
+* 在beaconManager中添加函数setMonitoringExpirationMill及setRangingExpirationMill用于设置判断beacon是否在region中的时间
+
+## Version 1.4.1
+
 * 添加对ABSensor401 传感器的支持
 
 ## Version 1.4.0
