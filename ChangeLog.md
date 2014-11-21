@@ -1,3 +1,8 @@
+## Version 1.4.3
+
+* 新增支持android5.0
+
+
 ## Version 1.4.2
 
 * 在beaconManager中添加函数setMonitoringExpirationMill及setRangingExpirationMill用于设置判断beacon是否在region中的时间
