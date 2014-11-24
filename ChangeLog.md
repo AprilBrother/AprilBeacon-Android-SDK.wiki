@@ -1,3 +1,7 @@
+## Version 1.4.4
+
+* 修复android5.0下部分bug
+
 ## Version 1.4.3
 
 * 新增支持android5.0
