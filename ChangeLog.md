@@ -1,6 +1,6 @@
 ## Version 1.4.5
 
-* 添加Log开关通过设置AprilL.enableDebugLogging(boolean enable);控制log输出
+* 添加sdk Log开关 通过设置AprilL.enableDebugLogging(boolean enable); 控制sdk log输出 TAG为AprilBrotherSDK
 
 ## Version 1.4.4
 
