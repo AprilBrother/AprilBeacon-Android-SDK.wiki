@@ -1,3 +1,7 @@
+## Version 1.4.5
+
+* 添加Log开关通过设置AprilL.enableDebugLogging(boolean enable);控制log输出
+
 ## Version 1.4.4
 
 * 修复android5.0下部分bug
