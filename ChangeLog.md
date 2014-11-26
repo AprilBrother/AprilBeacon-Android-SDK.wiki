@@ -1,3 +1,7 @@
+## Version 1.4.6
+
+* 解决俄语环境下小数点显示逗号问题 
+
 ## Version 1.4.5
 
 * 添加sdk Log开关 通过设置AprilL.enableDebugLogging(boolean enable); 控制sdk log输出 TAG为AprilBrotherSDK
