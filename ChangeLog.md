@@ -1,3 +1,7 @@
+## Version 1.4.7
+
+* 修复android 4.3以下使用isBluetoothEnable时crash的bug
+
 ## Version 1.4.6
 
 * 解决俄语环境下小数点显示逗号问题 
