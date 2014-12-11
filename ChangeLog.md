@@ -1,3 +1,7 @@
+## Version 1.4.8
+
+* 添加Beacon.getPower()获取电量  注：仅支持固件版本2.1及以上的AprilBeacon 否则获取的数据将不准确
+
 ## Version 1.4.7
 
 * 修复android 4.3以下使用isBluetoothEnable时crash的bug
