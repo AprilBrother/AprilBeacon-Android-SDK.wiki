@@ -1,3 +1,7 @@
+## Version 1.5.0
+
+* 修复获取三轴加速计数值不正确bug
+
 ## Version 1.4.9
 
 * 添加修改beacon校准功率measuredPower方法
