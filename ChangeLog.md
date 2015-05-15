@@ -1,3 +1,7 @@
+## Version 1.5.4
+
+* 新增不同beacon即使相同UUID、major、minor也可同时扫描显示
+
 ## Version 1.5.3
 
 * 适配小米等部分机型 解决1.5.1进入离开通知异常bug
