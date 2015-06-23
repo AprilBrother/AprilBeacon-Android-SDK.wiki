@@ -1,3 +1,7 @@
+## Version 1.6.0
+
+* 新增支持省电王，修复setForegroundScanPeriod设置waitTime无效bug
+
 ## Version 1.5.4
 
 * 新增不同beacon即使相同UUID、major、minor也可同时扫描显示
