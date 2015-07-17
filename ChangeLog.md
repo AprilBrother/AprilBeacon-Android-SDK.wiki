@@ -1,6 +1,7 @@
 ## Version 1.6.0
 
 * 新增支持省电王，修复setForegroundScanPeriod设置waitTime无效bug
+* 如需修改省电王，需在清单文件中配置ABeaconUartService服务，具体见README
 
 ## Version 1.5.4
 
