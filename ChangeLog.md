@@ -1,3 +1,7 @@
+## Version 1.6.1
+
+* 修复 version 1.6.0 无法修改省电王异常
+
 ## Version 1.6.0
 
 * 新增支持修改配置省电王，修复setForegroundScanPeriod设置waitTime无效bug
