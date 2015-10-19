@@ -1,3 +1,7 @@
+## Version 1.6.2
+
+* 修复1.6版本连接ABSensor异常、无法修改省电王异常，添加eddystone扫描及扫描模式和url、uid的修改
+
 ## Version 1.6.1
 
 * 修复 version 1.6.0 无法修改省电王异常
